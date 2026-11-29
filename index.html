@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF1E3">
+<title>我的单词本</title>
+<style>
+  :root {
+    --acc: #E8833A;
+    --ink: #2B2B2B;
+    --mute: #7A7A7A;
+    --bg: #F7F4EE;
+    --card: #FFFDF7;
+    --head: #FFF1E3;
+    --line: #F3E6D6;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 16px 12px 48px;
+    padding-bottom: calc(48px + env(safe-area-inset-bottom));
+  }
+  header.page {
+    padding: 8px 4px 16px;
+  }
+  header.page h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 0.02em;
+  }
+  header.page .sub {
+    margin-top: 4px;
+    color: var(--mute);
+    font-size: 13px;
+  }
+  .index {
+    background: #fff;
+    border: 1px solid #E6E6E6;
+    border-radius: 16px;
+    padding: 14px 16px 10px;
+    margin-bottom: 22px;
+  }
+  .index-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--mute);
+    margin: 0 0 8px;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  a.chip {
+    display: inline-block;
+    background: var(--head);
+    color: var(--ink);
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  a.chip:hover, a.chip:focus { background: #FFE4C7; }
+  .day { margin-bottom: 8px; }
+  .day-title {
+    margin: 8px 4px 12px;
+    font-size: 15px;
+    color: var(--ink);
+  }
+  .day-count {
+    margin-left: 8px;
+    color: var(--mute);
+    font-weight: 500;
+    font-size: 13px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    margin: 0 0 22px;
+    overflow: hidden;
+    scroll-margin-top: 12px;
+  }
+  .card:target {
+    box-shadow: 0 0 0 3px rgba(232, 131, 58, 0.45);
+  }
+  .card-head {
+    background: var(--head);
+    padding: 22px 24px 16px;
+  }
+  h1.word {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.15;
+    font-weight: 700;
+  }
+  .ipa {
+    font-size: 15px;
+    color: var(--mute);
+    margin-top: 6px;
+  }
+  .zh {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--acc);
+    margin-top: 6px;
+  }
+  .card-body { padding: 0 24px 18px; }
+  h2.sec {
+    margin: 18px 0 6px;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--ink);
+    border-left: 4px solid var(--acc);
+    padding-left: 10px;
+  }
+  .dict-src {
+    color: var(--acc);
+    font-size: 13px;
+    margin-top: 6px;
+  }
+  .bodyline {
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .mute {
+    color: var(--mute);
+    font-size: 14px;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="page">
+      <h1>我的单词本</h1>
+      <div class="sub">共 5 词 · 按北京时间更新于 2026年11月29日 15:41</div>
+    </header>
+    <nav class="index" aria-label="单词索引">
+      <p class="index-title">索引（点词名跳到卡片）</p>
+      <div class="chips"><a class="chip" href="#inherent">inherent</a><a class="chip" href="#fluctuate">fluctuate</a><a class="chip" href="#mitigate">mitigate</a><a class="chip" href="#paradigm">paradigm</a><a class="chip" href="#ubiquitous">ubiquitous</a></div>
+    </nav>
+    <section class="day"><h2 class="day-title">11月28日<span class="day-count">2 词</span></h2><article class="card" id="inherent"><div class="card-head"><h1 class="word">inherent</h1><div class="ipa">/ɪnˈhɪrənt/&nbsp;&nbsp;adj.</div><div class="zh">固有的；内在的；与生俱来的</div></div><div class="card-body"><h2 class="sec">权威词典释义</h2><div class="dict-src">Merriam-Webster</div><div class="bodyline">belonging to the basic nature of something or someone : involved in the constitution or essential character of something : intrinsic</div><div class="dict-src">Cambridge  (C2)</div><div class="bodyline">existing as a natural or basic part of something</div><h2 class="sec">词根记忆</h2><div class="bodyline">in-（在……里）+ haer（粘住）+ -ent</div><div class="mute">→ 粘在里面、拆不开的 → 固有的</div><h2 class="sec">联想记忆</h2><div class="bodyline">in + her + ent：“她”天生就“住”在里面</div><div class="mute">像基因一样，天生带着，去不掉</div><h2 class="sec">语感要点</h2><div class="bodyline">强调“本质上就有、无法分离”</div><div class="mute">常接 in/to：risks inherent in sth</div><h2 class="sec">例句</h2><div class="bodyline">There are risks inherent in every surgery.</div><div class="bodyline">Cardiac cells show inherent rhythmicity.</div><div class="mute">心肌细胞具有内在的节律性。</div><h2 class="sec">搭配 &amp; 词族</h2><div class="bodyline">inherent risk / flaw / value / uncertainty</div><div class="bodyline">adv. inherently   inheritance 是远亲</div><h2 class="sec">同义辨析</h2><div class="bodyline">intrinsic  本质的（偏哲学、价值）</div><div class="bodyline">innate  天生的（多指人的才能）</div><div class="bodyline">built-in  内置的（口语、设计）</div></div></article><article class="card" id="fluctuate"><div class="card-head"><h1 class="word">fluctuate</h1><div class="ipa">/ˈflʌktʃueɪt/&nbsp;&nbsp;v.</div><div class="zh">波动；起伏不定</div></div><div class="card-body"><h2 class="sec">权威词典释义</h2><div class="dict-src">Merriam-Webster</div><div class="bodyline">to shift back and forth uncertainly; to rise and fall in or as if in waves</div><div class="dict-src">Cambridge  (C2)</div><div class="bodyline">to change, especially continuously and between one level or thing and another</div><h2 class="sec">词根记忆</h2><div class="bodyline">fluct（拉丁：波浪）+ -ate（动词）</div><div class="mute">→ 像波浪一样起伏 → 波动</div><h2 class="sec">联想记忆</h2><div class="bodyline">fluct ≈ “浮克”：浮上去、克下来</div><div class="mute">像心电图 / 钙火花信号忽高忽低</div><h2 class="sec">语感要点</h2><div class="bodyline">强调“不规则、反复”的上下变化</div><div class="mute">比 change 更具体：来回起伏</div><h2 class="sec">例句</h2><div class="bodyline">Oil prices fluctuate with demand.</div><div class="bodyline">Calcium levels fluctuate during each beat.</div><div class="mute">每次心跳时钙水平都会波动。</div><h2 class="sec">搭配 &amp; 词族</h2><div class="bodyline">fluctuate between A and B / wildly</div><div class="bodyline">n. fluctuation   fluctuations in temperature</div><h2 class="sec">同义辨析</h2><div class="bodyline">vary  变化（最中性）</div><div class="bodyline">oscillate  有规律地摆动</div><div class="bodyline">waver  摇摆不定（偏犹豫）</div></div></article></section><section class="day"><h2 class="day-title">11月27日<span class="day-count">2 词</span></h2><article class="card" id="mitigate"><div class="card-head"><h1 class="word">mitigate</h1><div class="ipa">/ˈmɪtɪɡeɪt/&nbsp;&nbsp;v.</div><div class="zh">减轻；缓解</div></div><div class="card-body"><h2 class="sec">权威词典释义</h2><div class="dict-src">Merriam-Webster</div><div class="bodyline">to make (something) less severe, painful, or intense : alleviate</div><div class="dict-src">Cambridge  (formal)</div><div class="bodyline">to make something less harmful, unpleasant, or bad</div><h2 class="sec">词根记忆</h2><div class="bodyline">mitis（拉丁：温和）+ -ate（动词）</div><div class="mute">→ 使变温和 → 减轻</div><h2 class="sec">联想记忆</h2><div class="bodyline">谐音“米踢给他”：一脚把危机踢软</div><div class="mute">风险被踢软了，就是 mitigate</div><h2 class="sec">语感要点</h2><div class="bodyline">多搭配负面名词：risk, damage, impact</div><div class="mute">不是“根除”，只是“减轻程度”</div><div class="mute">别和 militate（起作用于）混淆</div><h2 class="sec">例句</h2><div class="bodyline">Wetlands help mitigate the effects of floods.</div><div class="bodyline">Drugs may mitigate calcium overload in cells.</div><div class="mute">药物可减轻细胞内钙超载。</div><h2 class="sec">搭配 &amp; 词族</h2><div class="bodyline">mitigate risk / damage / the impact of</div><div class="bodyline">n. mitigation   a. mitigating</div><h2 class="sec">同义辨析</h2><div class="bodyline">alleviate  缓解痛苦、症状</div><div class="bodyline">reduce  最通用，只指减少</div><div class="bodyline">ease  使轻松，口语化</div></div></article><article class="card" id="paradigm"><div class="card-head"><h1 class="word">paradigm</h1><div class="ipa">/ˈpærədaɪm/&nbsp;&nbsp;n.</div><div class="zh">范式；典范</div></div><div class="card-body"><h2 class="sec">权威词典释义</h2><div class="dict-src">Merriam-Webster</div><div class="bodyline">a philosophical and theoretical framework of a scientific school or discipline within which theories, laws, and generalizations and the experiments performed in support of them are formulated</div><div class="dict-src">Cambridge  (formal)</div><div class="bodyline">a model of something, or a very clear and typical example of something</div><h2 class="sec">词根记忆</h2><div class="bodyline">para-（旁边）+ deigma（展示）</div><div class="mute">→ 并排展示的样板 → 范式</div><h2 class="sec">联想记忆</h2><div class="bodyline">para 并排 + digm ≈ “d-i-g 挖”</div><div class="mute">挖出一套并排可套用的模板</div><h2 class="sec">语感要点</h2><div class="bodyline">学术味浓：科学“思维框架”</div><div class="mute">paradigm shift = 范式转移</div><div class="mute">也可指“典型范例”</div><h2 class="sec">例句</h2><div class="bodyline">The discovery triggered a paradigm shift.</div><div class="bodyline">Sparks changed the paradigm of Ca2+ signaling.</div><div class="mute">钙火花改变了钙信号的研究范式。</div><h2 class="sec">搭配 &amp; 词族</h2><div class="bodyline">a new / dominant paradigm</div><div class="bodyline">paradigm shift   adj. paradigmatic</div><h2 class="sec">同义辨析</h2><div class="bodyline">model  最通用的样板</div><div class="bodyline">framework  结构性框架</div><div class="bodyline">archetype  原型，最初的典型</div></div></article></section><section class="day"><h2 class="day-title">11月26日<span class="day-count">1 词</span></h2><article class="card" id="ubiquitous"><div class="card-head"><h1 class="word">ubiquitous</h1><div class="ipa">/juːˈbɪkwɪtəs/&nbsp;&nbsp;adj.</div><div class="zh">无处不在的；随处可见的</div></div><div class="card-body"><h2 class="sec">权威词典释义</h2><div class="dict-src">Merriam-Webster</div><div class="bodyline">existing or being everywhere at the same time; constantly encountered; widespread</div><div class="dict-src">Cambridge  (formal or humorous)</div><div class="bodyline">seeming to be everywhere</div><h2 class="sec">词根记忆</h2><div class="bodyline">ubique（拉丁：到处）+ -ous（形容词）</div><div class="mute">→ 到处都有的</div><h2 class="sec">联想记忆</h2><div class="bodyline">ubi ≈ “you be” —— 你在哪儿，它就在哪儿</div><div class="mute">像手机、Wi-Fi 一样如影随形</div><h2 class="sec">语感要点</h2><div class="bodyline">带夸张语气：多到“好像哪儿都有”</div><div class="mute">常含“多到烦 / 习以为常”的意味</div><h2 class="sec">例句</h2><div class="bodyline">Smartphones have become ubiquitous.</div><div class="bodyline">Calcium is a ubiquitous second messenger.</div><div class="mute">钙是普遍存在的第二信使。</div><h2 class="sec">搭配 &amp; 词族</h2><div class="bodyline">ubiquitous presence / species / technology</div><div class="bodyline">n. ubiquity   the ubiquity of smartphones</div><h2 class="sec">同义辨析</h2><div class="bodyline">widespread  普遍（最中性）</div><div class="bodyline">pervasive  渗透蔓延（常偏负面）</div><div class="bodyline">omnipresent  全在（神、抽象力量）</div></div></article></section>
+  </div>
+</body>
+</html>
